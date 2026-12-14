@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fafaf7">
+    <meta name="description" content="Siapkan pesan kolaborasi Riverdome.">
+    <title>Kolaborasi | Riverdome Creative Hub</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Lewati ke konten</a>
+    <header class="header">
+      <div class="shell nav-wrap">
+        <a href="index.html" class="brand" aria-label="Riverdome Home">
+          <img
+            class="brand-mark brand-mark-emboss"
+            src="assets/brand-dome-emboss.webp"
+            width="54"
+            height="34"
+            alt=""
+            aria-hidden="true"
+          >
+          <span>riverdome<span class="brand-dot">.</span><small>CREATIVE HUB</small></span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav" hidden>
+          <span></span>
+          <span></span>
+          <span class="sr">Buka menu</span>
+        </button>
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="index.html">Home</a>
+          <a href="about.html">Tentang</a>
+          <a href="ecosystem.html">Ekosistem</a>
+          <a href="programs.html">Program</a>
+          <a href="documentation.html">Dokumentasi</a>
+          <a href="community.html">Komunitas</a>
+          <a class="nav-cta" href="contact.html">Let’s collaborate <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="shell page-intro">
+        <div class="crumb"><a href="index.html">Home</a> <span>/</span> Kolaborasi</div>
+        <span class="eyebrow"><i></i>Kolaborasi</span>
+        <h1>Let’s make<br><em>something.</em></h1>
+        <p class="lead">Punya ide, proyek, atau rencana kerja sama? Mulai dengan menyiapkan pesan kolaborasi.</p>
+      </section>
+      <section class="shell split section tight contact-layout">
+        <div class="prose">
+          <span class="eyebrow"><i></i>START A CONVERSATION</span>
+          <h2>Good ideas grow together.</h2>
+          <p>Untuk produksi kreatif, eksplorasi AI, aset digital, edukasi, komunitas maupun partnership.</p>
+          <div class="notice">
+            <strong>Mode lokal</strong>
+            <p>Formulir ini belum terhubung ke server. Kamu dapat menyalin atau menyimpan pesan sebagai file. Tidak ada pesan yang dikirim otomatis.</p>
+          </div>
+          <details>
+            <summary>Apakah formulir ini merupakan pendaftaran?</summary>
+            <p>Tidak. Ini hanya alat untuk menyiapkan pesan minat atau kolaborasi.</p>
+          </details>
+          <details>
+            <summary>Apakah data saya tersimpan?</summary>
+            <p>Hanya jika kamu memilih menyimpan draf di browser atau mengunduhnya.</p>
+          </details>
+        </div>
+        <form id="contact-form" class="form-panel">
+          <div class="field">
+            <label for="name">Nama *</label>
+            <input
+              id="name"
+              name="name"
+              required
+              maxlength="100"
+              autocomplete="name"
+              placeholder="Nama lengkap"
+            >
+          </div>
+          <div class="field">
+            <label for="email">Email *</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              maxlength="254"
+              autocomplete="email"
+              placeholder="nama@email.com"
+            >
+          </div>
+          <div class="field">
+            <label for="interest">Minat kolaborasi</label>
+            <select id="interest" name="interest">
+              <option value="general">Kolaborasi kreatif</option>
+              <option value="education">Education</option>
+              <option value="creative-activities">Creative Activities</option>
+              <option value="workshops">Workshop</option>
+              <option value="events">Events</option>
+              <option value="festivals">Festivals</option>
+              <option value="program-edukasi">Program Edukasi</option>
+              <option value="program-digital">Program Digital</option>
+              <option value="program-event">Program Event</option>
+              <option value="community">Komunitas</option>
+              <option value="partner">Partnership</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Pesan *</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              maxlength="2000"
+              rows="5"
+              placeholder="Ceritakan ide atau kebutuhanmu…"
+            >
+            </textarea>
+            <small id="char-count">0 / 2000</small>
+          </div>
+          <div class="actions">
+            <button class="btn primary" type="submit">Unduh pesan ↓</button>
+            <button class="btn secondary" type="button" id="copy-message">Salin pesan</button>
+          </div>
+          <div class="draft-actions">
+            <button type="button" id="save-draft">Simpan draf di browser</button>
+            <button type="button" id="clear-draft">Hapus draf</button>
+          </div>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="shell">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img
+                class="brand-mark"
+                src="assets/brand-dome.svg"
+                width="46"
+                height="34"
+                alt=""
+                aria-hidden="true"
+              >
+              <span>riverdome<span class="brand-dot">.</span><small>CREATIVE HUB</small></span>
+            </a>
+            <p>Ruang untuk ide, karya dan masa depan kreatif.</p>
+          </div>
+          <div>
+            <strong>Explore</strong>
+            <a href="about.html">Tentang kami</a>
+            <a href="ecosystem.html">Ekosistem</a>
+            <a href="programs.html">Program</a>
+            <a href="documentation.html">Dokumentasi</a>
+          </div>
+          <div>
+            <strong>Connect</strong>
+            <a href="community.html">Komunitas</a>
+            <a href="contact.html">Kolaborasi</a>
+            <a href="privacy.html">Privasi</a>
+          </div>
+          <a href="#top" class="back-top" aria-label="Kembali ke atas">↑</a>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Riverdome Creative Hub.</span>
+          <span>CREATE · CONNECT · GROW</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,263 @@
+/* Community & Collaboration Hub — local page styles. */
+.community-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+}
+
+.community-hero h1 {
+  font-size: clamp(44px, 5.4vw, 78px);
+  margin-top: 18px;
+}
+
+.community-hero .actions {
+  margin-top: 26px;
+}
+
+.community-connection {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 25px 20px;
+  background: var(--soft);
+  text-align: center;
+  min-width: 0;
+}
+
+.community-emblem {
+  width: min(100%, 310px);
+  height: 180px;
+  object-fit: contain;
+}
+
+.community-programs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  gap: 8px;
+}
+
+.community-programs a {
+  display: grid;
+  gap: 4px;
+  border-radius: 12px;
+  padding: 13px 5px;
+  background: #e9f1d9;
+  border: 1px solid transparent;
+  transition: transform .2s, border-color .2s;
+}
+
+.community-programs a:nth-child(2) {
+  background: #e5f1f5;
+}
+
+.community-programs a:nth-child(3) {
+  background: #f8efd8;
+}
+
+.community-programs a:hover {
+  transform: translateY(-3px);
+  border-color: var(--green);
+}
+
+.community-programs small,
+.community-number {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  color: var(--green);
+}
+
+.community-connection p {
+  font-size: 13px;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.community-card,
+.community-partner,
+.community-photo {
+  margin: 0;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.community-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 26px;
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+
+.community-card:hover,
+.community-card:focus-within {
+  transform: translateY(-4px);
+  border-color: #bdcba9;
+  box-shadow: var(--shadow);
+}
+
+.community-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.community-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 50px;
+  height: 50px;
+  border-radius: 14px;
+  color: #395b40;
+  background: #edf3dc;
+}
+
+.community-icon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.community-card h3 {
+  font-size: clamp(23px, 2.2vw, 30px);
+  margin-bottom: 10px;
+}
+
+.community-card p {
+  font-size: 15px;
+}
+
+.community-card .community-example {
+  margin-top: 15px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  width: 100%;
+  font-size: 13px;
+  color: var(--green);
+}
+
+.community-card .text-link {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.community-band {
+  background: var(--soft);
+  border-block: 1px solid var(--line);
+}
+
+.community-partner {
+  padding: 18px;
+}
+
+.community-partner-art {
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--soft);
+}
+
+.community-partner img {
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  object-fit: contain;
+}
+
+.community-partner h3 {
+  margin: 18px 0 5px;
+  font-size: 22px;
+}
+
+.community-partner p,
+.community-photo figcaption {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.community-photo-art {
+  overflow: hidden;
+  background: var(--soft);
+}
+
+.community-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: transform .4s;
+}
+
+.community-photo:hover img {
+  transform: scale(1.035);
+}
+
+.community-photo figcaption {
+  padding: 15px 18px;
+}
+
+.community-last {
+  padding-top: 8px;
+}
+
+@media (max-width: 1000px) {
+  .community-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .community-connection {
+    max-width: 560px;
+  }
+
+  .community-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .community-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .community-card {
+    padding: 22px;
+  }
+
+  .community-hero h1 {
+    font-size: clamp(40px, 10vw, 54px);
+    overflow-wrap: anywhere;
+  }
+
+  .community-connection {
+    padding: 20px 12px;
+  }
+
+  .community-programs a {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .community-card,
+  .community-programs a,
+  .community-photo img {
+    transition: none;
+  }
+
+  .community-card:hover,
+  .community-card:focus-within,
+  .community-programs a:hover,
+  .community-photo:hover img {
+    transform: none;
+  }
+}

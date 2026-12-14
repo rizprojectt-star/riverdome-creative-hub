@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Community">
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#edf2e8"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#344d38" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#surface)"/>
+  <g fill="none" stroke="#dce5d8" stroke-width="1.2">
+    <circle cx="300" cy="200" r="148"/>
+    <circle cx="300" cy="200" r="126" stroke-dasharray="3 8"/>
+    <path d="M105 200 H495 M300 22 V378" opacity=".55"/>
+  </g>
+  <circle cx="300" cy="200" r="108" fill="#e2ef59" opacity=".88"/>
+  <g transform="translate(300 200) scale(1.12)" filter="url(#shadow)" fill="#fbfcf8" stroke="#334e3b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="-37" r="23"/><circle cx="-51" cy="-17" r="17"/><circle cx="51" cy="-17" r="17"/><path d="M-39 57 V32 Q-39 -3 0 -3 Q39 -3 39 32 V57Z M-45 19 Q-77 14 -77 43 V57 H-47 M45 19 Q77 14 77 43 V57 H47"/>
+  </g>
+  <circle cx="420" cy="99" r="5" fill="#4d6a50"/>
+  <circle cx="180" cy="301" r="5" fill="#4d6a50"/>
+</svg>

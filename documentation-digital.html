@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fafaf7">
+    <meta name="description" content="Galeri foto dan video kegiatan Riverdome Creative Hub.">
+    <title>Dokumentasi Digital | Riverdome Creative Hub</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js" defer></script>
+    <script src="assets/documentation/digital/media.js" defer></script>
+    <script src="assets/gallery.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Lewati ke konten</a>
+    <header class="header">
+      <div class="shell nav-wrap">
+        <a href="index.html" class="brand" aria-label="Riverdome Home">
+          <img
+            class="brand-mark brand-mark-emboss"
+            src="assets/brand-dome-emboss.webp"
+            width="54"
+            height="34"
+            alt=""
+            aria-hidden="true"
+          >
+          <span>riverdome<span class="brand-dot">.</span><small>CREATIVE HUB</small></span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav" hidden>
+          <span></span>
+          <span></span>
+          <span class="sr">Buka menu</span>
+        </button>
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="index.html">Home</a>
+          <a href="about.html">Tentang</a>
+          <a href="ecosystem.html">Ekosistem</a>
+          <a href="programs.html">Program</a>
+          <a href="documentation.html" aria-current="page">Dokumentasi</a>
+          <a href="community.html">Komunitas</a>
+          <a class="nav-cta" href="contact.html">Let’s collaborate <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="shell page-intro">
+        <div class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="documentation.html">Dokumentasi</a> <span>/</span> Digital</div>
+        <span class="eyebrow"><i></i>RIVERDOME / DOCUMENTATION / DIGITAL</span>
+        <h1>Dokumentasi <em>Digital.</em></h1>
+        <p class="lead">Dokumentasi eksplorasi teknologi, produksi media, dan kreasi digital.</p>
+      </section>
+      <section class="shell section tight" data-doc-gallery data-program="Digital" data-folder="assets/documentation/digital/">
+        <nav class="doc-program-switch" aria-label="Pilih program dokumentasi">
+          <a href="documentation-edukasi.html">Edukasi</a>
+          <a href="documentation-digital.html" aria-current="page">Digital</a>
+          <a href="documentation-event.html">Event</a>
+        </nav>
+        <div class="doc-toolbar">
+          <div class="filters" role="group" aria-label="Jenis dokumentasi">
+            <button class="filter" type="button" data-media="semua" aria-pressed="true">Semua</button>
+            <button class="filter" type="button" data-media="foto" aria-pressed="false">Foto</button>
+            <button class="filter" type="button" data-media="video" aria-pressed="false">Video</button>
+          </div>
+          <a class="text-link" href="documentation.html">← Semua program</a>
+        </div>
+        <p id="doc-count" class="meta" aria-live="polite">0 dokumentasi</p>
+        <div id="doc-grid" class="doc-gallery-grid"></div>
+        <div id="doc-empty" class="doc-empty">
+          <div class="doc-placeholder">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                  <rect x="8" y="13" width="48" height="38" rx="7"/>
+                  <circle cx="42" cy="25" r="5"/>
+                  <path d="M9 43 23 29 36 42 44 34 55 45"/>
+                </svg>
+          </div>
+          <h2>Dokumentasi belum tersedia.</h2>
+          <p>Foto dan video program Digital akan ditampilkan di sini setelah materi resmi ditambahkan.</p>
+        </div>
+        <noscript><p>Aktifkan JavaScript untuk menggunakan filter dan pemutar media.</p></noscript>
+      </section>
+      <dialog id="doc-viewer" class="doc-viewer" aria-labelledby="doc-viewer-title">
+        <div class="doc-viewer-head">
+          <div>
+            <p id="doc-viewer-meta" class="meta"></p>
+            <h2 id="doc-viewer-title">Dokumentasi</h2>
+          </div>
+          <button class="doc-icon-button" type="button" data-close aria-label="Tutup galeri">✕</button>
+        </div>
+        <div id="doc-viewer-media" class="doc-viewer-media"></div>
+        <div class="doc-viewer-nav">
+          <button class="btn secondary" data-prev type="button">← Sebelumnya</button>
+          <span id="doc-viewer-count" aria-live="polite"></span>
+          <button class="btn secondary" data-next type="button">Berikutnya →</button>
+        </div>
+      </dialog>
+    </main>
+    <footer>
+      <div class="shell">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img
+                class="brand-mark"
+                src="assets/brand-dome.svg"
+                width="46"
+                height="34"
+                alt=""
+                aria-hidden="true"
+              >
+              <span>riverdome<span class="brand-dot">.</span><small>CREATIVE HUB</small></span>
+            </a>
+            <p>Ruang untuk ide, karya dan masa depan kreatif.</p>
+          </div>
+          <div>
+            <strong>Explore</strong>
+            <a href="about.html">Tentang kami</a>
+            <a href="ecosystem.html">Ekosistem</a>
+            <a href="programs.html">Program</a>
+            <a href="documentation.html">Dokumentasi</a>
+          </div>
+          <div>
+            <strong>Connect</strong>
+            <a href="community.html">Komunitas</a>
+            <a href="contact.html">Kolaborasi</a>
+            <a href="privacy.html">Privasi</a>
+          </div>
+          <a href="#top" class="back-top" aria-label="Kembali ke atas">↑</a>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Riverdome Creative Hub.</span>
+          <span>CREATE · CONNECT · GROW</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

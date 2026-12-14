@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fafaf7">
+    <meta name="description" content="Tiga program inti dan tujuh unsur pendukung ekosistem Riverdome Creative Hub.">
+    <title>Ekosistem | Riverdome Creative Hub</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/ecosystem.css">
+    <script src="assets/main.js" defer></script>
+    <script src="assets/ecosystem.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Lewati ke konten</a>
+    <header class="header">
+      <div class="shell nav-wrap">
+        <a href="index.html" class="brand" aria-label="Riverdome Home">
+          <img
+            class="brand-mark brand-mark-emboss"
+            src="assets/brand-dome-emboss.webp"
+            width="54"
+            height="34"
+            alt=""
+            aria-hidden="true"
+          >
+          <span>riverdome<span class="brand-dot">.</span><small>CREATIVE HUB</small></span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav" hidden>
+          <span></span>
+          <span></span>
+          <span class="sr">Buka menu</span>
+        </button>
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="index.html">Home</a>
+          <a href="about.html">Tentang</a>
+          <a href="ecosystem.html" aria-current="page">Ekosistem</a>
+          <a href="programs.html">Program</a>
+          <a href="documentation.html">Dokumentasi</a>
+          <a href="community.html">Komunitas</a>
+          <a class="nav-cta" href="contact.html">Let’s collaborate <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="shell page-intro eco-intro">
+        <div class="crumb">
+          <a href="index.html">Home</a> <span>/</span> Ekosistem
+        </div>
+        <span class="eyebrow"><i></i>OUR CONNECTED ECOSYSTEM</span>
+        <h1>One ecosystem.<br><em>Endless possibilities.</em></h1>
+        <p class="lead">
+          Riverdome menghubungkan talenta, pembelajaran, teknologi, dan
+          kolaborasi melalui tiga program inti untuk menciptakan pengalaman
+          dan nilai kreatif yang berkelanjutan.
+        </p>
+      </section>
+      <section class="shell eco-section" aria-labelledby="eco-map-title">
+        <div class="eco-topline">
+          <div>
+            <span class="eyebrow"><i></i>01 / ECOSYSTEM MAP</span>
+            <h2 id="eco-map-title">Everything is connected.</h2>
+          </div>
+          <p>Pilih satu unsur untuk menjelajahi fungsi dan contohnya.</p>
+        </div>
+        <div class="eco-layout" data-ecosystem>
+          <div class="eco-map" aria-label="Peta interaktif ekosistem Riverdome">
+            <svg class="eco-connections" viewBox="0 0 840 640" aria-hidden="true">
+              <ellipse cx="420" cy="314" rx="318" ry="253" class="eco-orbit" />
+              <ellipse cx="420" cy="314" rx="268" ry="207" class="eco-orbit eco-orbit-inner" />
+              <circle cx="420" cy="315" r="132" class="eco-orbit eco-orbit-inner" />
+              <path class="eco-edge eco-edge-core" data-edge="edukasi" d="M420 315 L230 213" />
+              <path class="eco-edge eco-edge-core" data-edge="digital" d="M420 315 L610 213" />
+              <path class="eco-edge eco-edge-core" data-edge="event" d="M420 315 L420 478" />
+              <path class="eco-edge eco-edge-support" data-edge="human" d="M137 65 L222 140" />
+              <path class="eco-edge eco-edge-support" data-edge="community" d="M420 55 L420 133" />
+              <path class="eco-edge eco-edge-support" data-edge="technology" d="M703 65 L618 140" />
+              <path class="eco-edge eco-edge-support" data-edge="research" d="M115 408 L206 380" />
+              <path class="eco-edge eco-edge-support" data-edge="infrastructure" d="M725 408 L634 380" />
+              <path class="eco-edge eco-edge-support" data-edge="partnership" d="M220 573 L280 495" />
+              <path class="eco-edge eco-edge-support" data-edge="business" d="M620 573 L560 495" />
+            </svg>
+            <div class="eco-hub">
+              <img src="assets/brand-dome-emboss.webp" alt="" width="80" height="51">
+              <strong>RIVERDOME</strong>
+              <small>CREATIVE HUB</small>
+              <span>ECOSYSTEM</span>
+            </div>
+            <a class="eco-node eco-node-core eco-edukasi"
+              href="#eco-detail-edukasi"
+              data-node="edukasi"
+              style="--x: 27.381%; --y: 33.281%">
+              <span class="eco-node-index">01 / PROGRAM</span>
+              <img src="assets/activity-education.svg" alt="" width="38" height="25">
+              <strong>Edukasi</strong>
+              <small>LEARN</small>
+            </a>
+            <a class="eco-node eco-node-core eco-digital"
+              href="#eco-detail-digital"
+              data-node="digital"
+              style="--x: 72.619%; --y: 33.281%">
+              <span class="eco-node-index">02 / PROGRAM</span>
+              <img src="assets/activity-creative-activities.svg" alt="" width="38" height="25">
+              <strong>Digital</strong>
+              <small>CREATE</small>
+            </a>
+            <a class="eco-node eco-node-core eco-event"
+              href="#eco-detail-event"
+              data-node="event"
+              style="--x: 50.000%; --y: 74.688%">
+              <span class="eco-node-index">03 / PROGRAM</span>
+              <img src="assets/activity-events.svg" alt="" width="38" height="25">
+              <strong>Event</strong>
+              <small>CONNECT</small>
+            </a>
+            <a class="eco-node eco-node-support eco-human"
+              href="#eco-detail-human"
+              data-node="human"
+              style="--x: 16.310%; --y: 10.156%">
+              <span class="eco-node-index">04 / ENABLER</span>
+              <strong>Creative Talent</strong>
+              <small>EMPOWER</small>
+            </a>
+            <a class="eco-node eco-node-support eco-community"
+              href="#eco-detail-community"
+              data-node="community"
+              style="--x: 50.000%; --y: 8.594%">
+              <span class="eco-node-index">05 / ENABLER</span>
+              <strong>Creative Community</strong>
+              <small>CONNECT</small>
+            </a>
+            <a class="eco-node eco-node-support eco-technology"
+              href="#eco-detail-technology"
+              data-node="technology"
+              style="--x: 83.690%; --y: 10.156%">
+              <span class="eco-node-index">06 / ENABLER</span>
+              <strong>Creative Technology</strong>
+              <small>ENABLE</small>
+            </a>
+            <a class="eco-node eco-node-support eco-research"
+              href="#eco-detail-research"
+              data-node="research"
+              style="--x: 13.690%; --y: 63.750%">
+              <span class="eco-node-index">07 / ENABLER</span>
+              <strong>Creative Innovation</strong>
+              <small>EXPLORE</small>
+            </a>
+            <a class="eco-node eco-node-support eco-infrastructure"
+              href="#eco-detail-infrastructure"
+              data-node="infrastructure"
+              style="--x: 86.310%; --y: 63.750%">
+              <span class="eco-node-index">08 / ENABLER</span>
+              <strong>Creative Spaces</strong>
+              <small>FACILITATE</small>
+            </a>
+            <a class="eco-node eco-node-support eco-partnership"
+              href="#eco-detail-partnership"
+              data-node="partnership"
+              style="--x: 26.190%; --y: 89.531%">
+              <span class="eco-node-index">09 / ENABLER</span>
+              <strong>Strategic Partnerships</strong>
+              <small>COLLABORATE</small>
+            </a>
+            <a class="eco-node eco-node-support eco-business"
+              href="#eco-detail-business"
+              data-node="business"
+              style="--x: 73.810%; --y: 89.531%">
+              <span class="eco-node-index">10 / ENABLER</span>
+              <strong>Creative Economy</strong>
+              <small>SUSTAIN</small>
+            </a>
+          </div>
+          <aside class="eco-inspector" aria-label="Informasi unsur terpilih">
+            <div class="eco-inspector-top">
+              <span class="eco-live-dot"></span>
+              <span>ECOSYSTEM EXPLORER</span>
+              <span class="eco-inspector-count">10 UNSUR</span>
+            </div>
+            <p class="sr" data-eco-status role="status"></p>
+            <article class="eco-detail" id="eco-detail-edukasi" data-detail="edukasi">
+              <span class="eco-detail-number">01 / PROGRAM INTI</span>
+              <h3>Edukasi<span>.</span></h3>
+              <p class="eco-detail-element">Learning · Skills · Growth</p>
+              <p class="eco-detail-description">
+                Ruang belajar yang menghubungkan pengetahuan dengan praktik
+                kreatif, agar peserta dapat mengembangkan keterampilan dan potensi
+                diri.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Kelas seni, desain, dan literasi digital</li>
+                <li>Workshop praktik dan pelatihan</li>
+                <li>Mentoring bersama praktisi</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Membekali peserta untuk berkarya di program Digital dan berpartisipasi dalam Event.
+              </p>
+              <a class="btn primary eco-detail-link" href="program-edukasi.html">
+                Lihat program Edukasi <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article class="eco-detail" id="eco-detail-digital" data-detail="digital">
+              <span class="eco-detail-number">02 / PROGRAM INTI</span>
+              <h3>Digital<span>.</span></h3>
+              <p class="eco-detail-element">Ideas · Technology · Creation</p>
+              <p class="eco-detail-description">
+                Ruang eksplorasi dan produksi karya digital yang memadukan
+                kreativitas, keterampilan, serta teknologi yang relevan.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Desain grafis, fotografi, dan videografi</li>
+                <li>Film, animasi, dan konten digital</li>
+                <li>Eksplorasi AI dan aset digital</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Mengubah hasil pembelajaran menjadi karya yang dapat diperkenalkan melalui Event.
+              </p>
+              <a class="btn primary eco-detail-link" href="program-digital.html">
+                Lihat program Digital <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article class="eco-detail" id="eco-detail-event" data-detail="event">
+              <span class="eco-detail-number">03 / PROGRAM INTI</span>
+              <h3>Event<span>.</span></h3>
+              <p class="eco-detail-element">Experience · Culture · Connection</p>
+              <p class="eco-detail-description">
+                Ruang pertemuan untuk merayakan kreativitas, memperkenalkan karya,
+                dan membangun pengalaman bersama masyarakat.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Festival seni dan budaya</li>
+                <li>Pameran dan pertunjukan kreatif</li>
+                <li>Talkshow dan pertemuan komunitas</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Mempertemukan talenta, karya, mitra, dan pengunjung dari program
+                Edukasi serta Digital.
+              </p>
+              <a class="btn primary eco-detail-link" href="program-event.html">
+                Lihat program Event <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article class="eco-detail" id="eco-detail-human" data-detail="human">
+              <span class="eco-detail-number">04 / UNSUR PENDUKUNG</span>
+              <h3>Creative Talent<span>.</span></h3>
+              <p class="eco-detail-element">People · Potential · Creativity</p>
+              <p class="eco-detail-description">
+                Talenta dari berbagai latar belakang yang membawa pengetahuan,
+                ide, dan keterampilan untuk menghidupkan ekosistem Riverdome.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Kreator, seniman, dan desainer</li>
+                <li>Pelajar, mahasiswa, dan pembelajar</li>
+                <li>Mentor, praktisi, dan fasilitator</li>
+                <li>Filmmaker, inovator digital, dan pelaku event</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Mengembangkan potensi individu dan memperkuat kolaborasi di seluruh program.
+              </p>
+            </article>
+            <article class="eco-detail" id="eco-detail-community" data-detail="community">
+              <span class="eco-detail-number">05 / UNSUR PENDUKUNG</span>
+              <h3>Creative Community<span>.</span></h3>
+              <p class="eco-detail-element">Network · Belonging · Collaboration</p>
+              <p class="eco-detail-description">
+                Jejaring komunitas yang mempertemukan minat dan keahlian untuk
+                berbagi pengalaman, saling belajar, serta menciptakan kegiatan
+                bersama.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Komunitas seni, budaya, dan hobi</li>
+                <li>Komunitas pelajar dan kreator digital</li>
+                <li>Pertemuan komunitas dan proyek kolaboratif</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Menghubungkan peserta, kreator, dan masyarakat dalam ketiga program.
+              </p>
+              <a class="btn primary eco-detail-link" href="community.html">
+                Kenali komunitas <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article class="eco-detail" id="eco-detail-technology" data-detail="technology">
+              <span class="eco-detail-number">06 / UNSUR PENDUKUNG</span>
+              <h3>Creative Technology<span>.</span></h3>
+              <p class="eco-detail-element">Tools · Media · Possibilities</p>
+              <p class="eco-detail-description">
+                Pemanfaatan teknologi sebagai sarana belajar, bereksperimen,
+                menghasilkan karya, dan memperkaya pengalaman kegiatan kreatif.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Perangkat desain, multimedia, dan AI</li>
+                <li>Peralatan foto, video, serta audio visual</li>
+                <li>Platform pembelajaran dan media interaktif</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Memperkuat pengalaman belajar, produksi digital, dan penyelenggaraan event.
+              </p>
+            </article>
+            <article class="eco-detail" id="eco-detail-research" data-detail="research">
+              <span class="eco-detail-number">07 / UNSUR PENDUKUNG</span>
+              <h3>Creative Innovation<span>.</span></h3>
+              <p class="eco-detail-element">Research · Experiment · Ideas</p>
+              <p class="eco-detail-description">
+                Eksplorasi ide, metode, dan format kegiatan baru melalui riset,
+                percobaan, serta evaluasi pengalaman kreatif.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Riset kebutuhan peserta dan komunitas</li>
+                <li>Eksperimen seni, media, dan teknologi</li>
+                <li>Pengembangan konsep workshop dan festival</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Mengembangkan program yang lebih relevan, menarik, dan bermanfaat.
+              </p>
+            </article>
+            <article class="eco-detail" id="eco-detail-infrastructure" data-detail="infrastructure">
+              <span class="eco-detail-number">08 / UNSUR PENDUKUNG</span>
+              <h3>Creative Spaces<span>.</span></h3>
+              <p class="eco-detail-element">Space · Facilities · Experience</p>
+              <p class="eco-detail-description">
+                Ruang dan fasilitas pendukung yang memungkinkan kegiatan belajar,
+                berkarya, bertemu, serta merayakan kreativitas berlangsung dengan
+                nyaman.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Ruang kelas dan workshop</li>
+                <li>Studio kreatif dan area kolaborasi</li>
+                <li>Area pameran dan venue event</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Mendukung pelaksanaan ketiga program melalui fasilitas yang sesuai kebutuhan.
+              </p>
+            </article>
+            <article class="eco-detail" id="eco-detail-partnership" data-detail="partnership">
+              <span class="eco-detail-number">09 / UNSUR PENDUKUNG</span>
+              <h3>Strategic Partnerships<span>.</span></h3>
+              <p class="eco-detail-element">Partners · Opportunities · Impact</p>
+              <p class="eco-detail-description">
+                Kolaborasi lintas sektor untuk memperluas akses pembelajaran,
+                sumber daya, jejaring, serta peluang pengembangan kegiatan
+                kreatif.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Sekolah, universitas, dan lembaga edukasi</li>
+                <li>Komunitas, industri kreatif, dan UMKM</li>
+                <li>Sponsor, institusi publik, dan mitra event</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Mendorong kerja sama program, dukungan fasilitas, dan peluang kolaborasi.
+              </p>
+              <a class="btn primary eco-detail-link" href="contact.html">
+                Jajaki kolaborasi <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article class="eco-detail" id="eco-detail-business" data-detail="business">
+              <span class="eco-detail-number">10 / UNSUR PENDUKUNG</span>
+              <h3>Creative Economy<span>.</span></h3>
+              <p class="eco-detail-element">Value · Opportunity · Sustainability</p>
+              <p class="eco-detail-description">
+                Pengembangan nilai ekonomi dari kegiatan, keterampilan, dan karya
+                kreatif untuk mendukung keberlanjutan ekosistem Riverdome.
+              </p>
+              <h4>Contoh kegiatan / sumber daya</h4>
+              <ul class="eco-examples">
+                <li>Workshop dan kelas berbayar</li>
+                <li>Produk digital, karya seni, dan jasa kreatif</li>
+                <li>Tiket event, sponsorship, dan bazar kreatif</li>
+              </ul>
+              <h4>Peran dalam ekosistem</h4>
+              <p class="eco-crosscut">
+                Membuka peluang ekonomi bagi talenta sekaligus mendukung keberlanjutan program.
+              </p>
+            </article>
+            <div class="eco-legend">
+              <span><i class="eco-legend-core"></i>3 program inti</span>
+              <span><i class="eco-legend-support"></i>7 unsur pendukung</span>
+            </div>
+          </aside>
+        </div>
+        <p class="eco-map-note">
+          Edukasi, Digital, dan Event saling melengkapi dengan dukungan tujuh
+          unsur ekosistem. Contoh kegiatan dan fasilitas di atas merupakan
+          arah pengembangan, bukan daftar layanan atau mitra yang sudah tersedia.
+        </p>
+      </section>
+      <section class="shell section eco-flow-section" aria-labelledby="eco-flow-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow"><i></i>02 / HOW IT CONNECTS</span>
+            <h2 id="eco-flow-title">From ideas to impact.</h2>
+            <p>
+              Tiga program saling melengkapi: belajar, menciptakan karya,
+              lalu berbagi pengalaman dengan komunitas.
+            </p>
+          </div>
+          <a class="btn secondary" href="programs.html">Jelajahi program <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="eco-flow">
+          <a href="program-edukasi.html" class="eco-flow-card">
+            <img src="assets/program-edukasi-emboss.webp" alt="" loading="lazy">
+            <div>
+              <span>01 / LEARN</span>
+              <h3>Edukasi</h3>
+              <p>Bangun pengetahuan dan keterampilan.</p>
+            </div>
+            <span class="eco-flow-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="program-digital.html" class="eco-flow-card">
+            <img src="assets/program-digital-emboss.webp" alt="" loading="lazy">
+            <div>
+              <span>02 / CREATE</span>
+              <h3>Digital</h3>
+              <p>Ubah ide menjadi karya kreatif.</p>
+            </div>
+            <span class="eco-flow-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="program-event.html" class="eco-flow-card">
+            <img src="assets/program-event-emboss.webp" alt="" loading="lazy">
+            <div>
+              <span>03 / CONNECT</span>
+              <h3>Event</h3>
+              <p>Bagikan karya dan perluas jejaring.</p>
+            </div>
+            <span class="eco-flow-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+      <section class="shell section">
+        <div class="cta">
+          <div>
+            <span class="eyebrow"><i></i>MAKE SOMETHING MATTER</span>
+            <h2>Great things<br>grow <em>together.</em></h2>
+            <p>Mulai dari satu percakapan. Wujudkan ide bersama Riverdome.</p>
+          </div>
+          <a class="btn primary" href="contact.html">Mulai kolaborasi<span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="shell">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html">
+              <img
+                class="brand-mark"
+                src="assets/brand-dome.svg"
+                width="46"
+                height="34"
+                alt=""
+                aria-hidden="true"
+              >
+              <span>riverdome<span class="brand-dot">.</span><small>CREATIVE HUB</small></span>
+            </a>
+            <p>Ruang untuk ide, karya dan masa depan kreatif.</p>
+          </div>
+          <div>
+            <strong>Explore</strong>
+            <a href="about.html">Tentang kami</a>
+            <a href="ecosystem.html">Ekosistem</a>
+            <a href="programs.html">Program</a>
+            <a href="documentation.html">Dokumentasi</a>
+          </div>
+          <div>
+            <strong>Connect</strong>
+            <a href="community.html">Komunitas</a>
+            <a href="contact.html">Kolaborasi</a>
+            <a href="privacy.html">Privasi</a>
+          </div>
+          <a href="#top" class="back-top" aria-label="Kembali ke atas">↑</a>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Riverdome Creative Hub.</span>
+          <span>CREATE · CONNECT · GROW</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
